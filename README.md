@@ -4,7 +4,7 @@
 
 A small practice shop with a coupon: spend TK 200 and the code SELL200 takes 20% off.
 
-**[Live site](https://nizam-summer-sale.netlify.app)**
+**[Live site](https://summer-sale-shop.netlify.app)**
 
 ## Features
 
